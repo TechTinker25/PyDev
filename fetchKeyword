@@ -4,7 +4,7 @@ import keyword
 keyword.kwlist
 
 """
-iskeyword() :- it is an function used to check whether the string or word is keyword or not
+iskeyword() :- it is a function used to check whether the string or word is keyword or not
 """
 keyword.iskeyword("if")
 
@@ -13,7 +13,7 @@ import keyword
 keyword.softkwlist
 
 """
-issoftkeyword() :- It is an function used to check whether the string or word is softkeyword or not
+issoftkeyword() :- It is a function used to check whether the string or word is softkeyword or not
 """
 keyword.issoftkeyword("Case")
 
