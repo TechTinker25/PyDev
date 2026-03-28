@@ -1,0 +1,4 @@
+# TO Fetch All Keyword Present In Python
+
+import keyword
+keyword.kwlist
