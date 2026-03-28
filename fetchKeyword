@@ -1,4 +1,19 @@
-# TO Fetch All Keyword Present In Python
+# TO Fetch All Keywords Present In Python
 
 import keyword
 keyword.kwlist
+
+"""
+iskeyword() :- it is an function used to check whether the string or word is keyword or not
+"""
+keyword.iskeyword("if")
+
+# TO Fetch All Soft Keywords
+import keyword
+keyword.softkwlist
+
+"""
+issoftkeyword() :- It is an function used to check whether the string or word is softkeyword or not
+"""
+keyword.issoftkeyword("Case")
+
